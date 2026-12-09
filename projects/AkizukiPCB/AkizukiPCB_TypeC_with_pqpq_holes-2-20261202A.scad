@@ -12,8 +12,8 @@ model_id = "TypeC_PQPQ-2-20261202A";
 // Base plate (Akizuki C-board)
 base_width   = 48.0;
 base_depth   = 72.0;
-base_height  =  5.0; // ← 2.5;
-base_height2 =  2.5;
+base_height  =  5.0;
+base_height2 =  2.5; 
 
 // Mounting holes (M3)
 screw_hole_diameter = 3.2;
